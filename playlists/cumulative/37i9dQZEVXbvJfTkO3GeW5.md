@@ -4,7 +4,7 @@
 
 > Catch all the latest music from artists you follow, plus new singles picked for you\. Updates every Friday.
 
-6,593 songs - 16 day 5 hr 31 min
+6,594 songs - 16 day 5 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -6549,7 +6549,8 @@
 | [回音如果](https://open.spotify.com/track/4Pg1AytAf3iPwVK8XZ4EPH) | [黄霄雲](https://open.spotify.com/artist/4vcc1VAbvzJjbMTsPYL6OU) | [回音如果](https://open.spotify.com/album/0nPIJhKUW4uqpzMyTyKNDV) | 4:56 | 2024-09-19 | 2024-09-27 |
 | [回音如果 \- 伴奏](https://open.spotify.com/track/1IKQS6IE2FCClG9dIwXLJM) | [黄霄雲](https://open.spotify.com/artist/4vcc1VAbvzJjbMTsPYL6OU) | [回音如果](https://open.spotify.com/album/0nPIJhKUW4uqpzMyTyKNDV) | 4:56 | 2024-09-19 | 2024-09-22 |
 | [奈何奈何（网剧《说英雄谁是英雄》插曲）](https://open.spotify.com/track/3dq2DoXM31O9onS1Fvoma8) | [黃霄雲](https://open.spotify.com/artist/2xwlufPslbQKrv1MXDBpIM) | [说英雄谁是英雄 网剧原声带](https://open.spotify.com/album/0LKTngbMGYJipI3RKGdehz) | 4:39 | 2025-06-12 | 2025-07-01 |
-| [契 \(《古乐风华录》电视剧插曲\)](https://open.spotify.com/track/6EXjqvgcrjL2hc2gCoJzaX) | [黃霄雲](https://open.spotify.com/artist/2xwlufPslbQKrv1MXDBpIM) | [契 \(《古乐风华录》电视剧插曲\)](https://open.spotify.com/album/2IwZcOBY2CY1u8Lrb0qJVb) | 3:05 | 2026-12-03 |  |
+| [契 \(《古乐风华录》电视剧插曲\)](https://open.spotify.com/track/6EXjqvgcrjL2hc2gCoJzaX) | [黃霄雲](https://open.spotify.com/artist/2xwlufPslbQKrv1MXDBpIM) | [契 \(《古乐风华录》电视剧插曲\)](https://open.spotify.com/album/2IwZcOBY2CY1u8Lrb0qJVb) | 3:05 | 2026-12-03 | 2026-12-15 |
+| [契 \- 伴奏](https://open.spotify.com/track/623ba7FqRsEoExY4d9rRkj) | [黃霄雲](https://open.spotify.com/artist/2xwlufPslbQKrv1MXDBpIM) | [契 \(《古乐风华录》电视剧插曲\)](https://open.spotify.com/album/2IwZcOBY2CY1u8Lrb0qJVb) | 3:05 | 2026-12-10 |  |
 | [定玄](https://open.spotify.com/track/5VEYm9ocDSWJMTgJ114b9B) | [Wuthering Waves](https://open.spotify.com/artist/4NJxtQzTTeO3ObGlBcxVAh), [黃霄雲](https://open.spotify.com/artist/2xwlufPslbQKrv1MXDBpIM), [楊秉音](https://open.spotify.com/artist/1zt0AgX8t1OzwdYdEMH2l0) | [Eisodus\(Original Game Soundtrack\)](https://open.spotify.com/album/1KZLMbAsjPPk5uojUQHs5x) | 4:16 | 2026-07-02 | 2026-07-17 |
 | [将安（《与晋长安》影视剧羁绊守护曲/插曲）](https://open.spotify.com/track/6uKlvIOtFlp1PUDDLaofKd) | [黃霄雲](https://open.spotify.com/artist/2xwlufPslbQKrv1MXDBpIM) | [将安（《与晋长安》影视剧羁绊守护曲/插曲）](https://open.spotify.com/album/2pHTfyWtkDG7sVFluOd6Wu) | 4:35 | 2025-08-28 | 2025-08-30 |
 | [小雲](https://open.spotify.com/track/4brouIzP6svW260R6gGk53) | [黄霄雲](https://open.spotify.com/artist/4vcc1VAbvzJjbMTsPYL6OU) | [小雲](https://open.spotify.com/album/61EyaB5OtGuL7L1yQEXBHH) | 3:33 | 2024-09-12 | 2024-09-20 |
